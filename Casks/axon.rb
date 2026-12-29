@@ -1,6 +1,6 @@
 cask "axon" do
-  version "0.4.0"
-  sha256 "edd08335560dadf32ee4b7397d72d406774438d6848e6c8c049b5bf714bbaf6a"
+  version "0.4.1"
+  sha256 "f4217634360f85111a1628a669959261bda390271383b01086bf81aa43bd8c33"
 
   url "https://github.com/bleugreen/axon/releases/download/v#{version}/Axon-#{version}-macos-aarch64.zip"
   name "Axon"
